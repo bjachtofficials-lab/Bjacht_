@@ -1,0 +1,497 @@
+.vision-section {
+  padding: 100px 20px;
+  background: #0a192f;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.vision-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 120px;
+  align-items: center;
+}
+
+.vision-content {
+  position: relative;
+}
+
+.vision-header {
+  margin-bottom: 50px;
+}
+
+.vision-title {
+  font-size: 3.8rem;
+  font-weight: 700;
+  color: #4da6ff;
+  margin: 0;
+  line-height: 1.1;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  position: relative;
+  display: inline-block;
+}
+
+.vision-title::after {
+  content: '';
+  position: absolute;
+  bottom: -15px;
+  left: 0;
+  width: 100px;
+  height: 4px;
+  background: #4da6ff;
+  border-radius: 2px;
+}
+
+.vision-text-content {
+  padding: 20px 0;
+}
+
+.vision-main-text {
+  margin-bottom: 60px;
+}
+
+.vision-slogan {
+  font-size: 1.9rem;
+  line-height: 1.5;
+  color: #e6f1ff;
+  font-weight: 400;
+  margin: 0 0 25px 0;
+}
+
+.vision-subtext {
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: #a8b2d1;
+  font-weight: 300;
+  margin: 0;
+}
+
+.vision-contact-section {
+  background: rgba(77, 166, 255, 0.05);
+  border-radius: 15px;
+  padding: 35px;
+  border: 1px solid rgba(77, 166, 255, 0.1);
+}
+
+.vision-cta {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.cta-question {
+  font-size: 1.5rem;
+  color: white;
+  font-weight: 500;
+  margin: 0;
+  text-align: center;
+}
+
+.contact-button {
+  background: linear-gradient(135deg, #4da6ff 0%, #2d8de8 100%);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 22px 55px;
+  font-size: 1.4rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 12px 35px rgba(77, 166, 255, 0.4);
+  position: relative;
+  overflow: hidden;
+  letter-spacing: 0.8px;
+  max-width: 250px;
+  margin: 0 auto;
+  display: block;
+  text-transform: uppercase;
+}
+
+.contact-button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 50px rgba(77, 166, 255, 0.5);
+  background: linear-gradient(135deg, #5db0ff 0%, #3d9af3 100%);
+}
+
+.contact-button:active {
+  transform: translateY(-2px);
+}
+
+.contact-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left 0.7s ease;
+}
+
+.contact-button:hover::before {
+  left: 100%;
+}
+
+.vision-images {
+  position: relative;
+}
+
+.vision-image-stack {
+  position: relative;
+  width: 100%;
+  height: 650px;
+}
+
+.vision-image-wrapper {
+  position: absolute;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4);
+  border: 3px solid rgba(77, 166, 255, 0.1);
+  transition: transform 0.4s ease;
+}
+
+.vision-image-wrapper:hover {
+  transform: translateY(-5px);
+  border-color: rgba(77, 166, 255, 0.3);
+}
+
+.main-vision-wrapper {
+  width: 500px;
+  height: 550px;
+  top: 0;
+  right: 0;
+  z-index: 2;
+}
+
+.overlay-vision-wrapper {
+  width: 450px;
+  height: 500px;
+  bottom: 0;
+  left: 0;
+  z-index: 3;
+}
+
+.vision-big-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.vision-image-wrapper:hover .vision-big-image {
+  transform: scale(1.08);
+}
+
+.image-caption {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: rgba(10, 25, 47, 0.85);
+  color: #4da6ff;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(77, 166, 255, 0.2);
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-25px);
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-float-delay {
+  animation: float 6s ease-in-out infinite 1.5s;
+}
+
+@media (max-width: 1400px) {
+  .vision-container {
+    gap: 100px;
+  }
+  
+  .main-vision-wrapper {
+    width: 450px;
+    height: 500px;
+  }
+  
+  .overlay-vision-wrapper {
+    width: 400px;
+    height: 450px;
+  }
+  
+  .vision-image-stack {
+    height: 600px;
+  }
+  
+  .vision-slogan {
+    font-size: 1.8rem;
+  }
+  
+  .vision-subtext {
+    font-size: 1.1rem;
+  }
+  
+  .cta-question {
+    font-size: 1.4rem;
+  }
+  
+  .contact-button {
+    padding: 20px 50px;
+    font-size: 1.3rem;
+    max-width: 230px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .vision-container {
+    gap: 90px;
+  }
+  
+  .main-vision-wrapper {
+    width: 400px;
+    height: 450px;
+  }
+  
+  .overlay-vision-wrapper {
+    width: 350px;
+    height: 400px;
+  }
+  
+  .vision-image-stack {
+    height: 550px;
+  }
+  
+  .vision-title {
+    font-size: 3.2rem;
+  }
+  
+  .vision-slogan {
+    font-size: 1.7rem;
+  }
+  
+  .vision-subtext {
+    font-size: 1.05rem;
+  }
+  
+  .cta-question {
+    font-size: 1.35rem;
+  }
+  
+  .contact-button {
+    padding: 19px 45px;
+    font-size: 1.25rem;
+    max-width: 220px;
+  }
+}
+
+@media (max-width: 992px) {
+  .vision-container {
+    grid-template-columns: 1fr;
+    gap: 70px;
+  }
+  
+  .vision-content {
+    order: 2;
+  }
+  
+  .vision-images {
+    order: 1;
+    height: 500px;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+  
+  .vision-image-stack {
+    height: 450px;
+  }
+  
+  .main-vision-wrapper {
+    width: 350px;
+    height: 400px;
+  }
+  
+  .overlay-vision-wrapper {
+    width: 300px;
+    height: 350px;
+  }
+  
+  .vision-title {
+    font-size: 2.8rem;
+  }
+  
+  .vision-slogan {
+    font-size: 1.6rem;
+  }
+  
+  .vision-subtext {
+    font-size: 1rem;
+  }
+  
+  .cta-question {
+    font-size: 1.3rem;
+  }
+  
+  .contact-button {
+    padding: 18px 42px;
+    font-size: 1.2rem;
+    max-width: 210px;
+  }
+}
+
+@media (max-width: 768px) {
+  .vision-section {
+    padding: 70px 15px;
+  }
+  
+  .vision-images {
+    height: 400px;
+  }
+  
+  .vision-image-stack {
+    height: 380px;
+  }
+  
+  .main-vision-wrapper {
+    width: 280px;
+    height: 320px;
+  }
+  
+  .overlay-vision-wrapper {
+    width: 240px;
+    height: 280px;
+  }
+  
+  .vision-title {
+    font-size: 2.5rem;
+  }
+  
+  .vision-slogan {
+    font-size: 1.4rem;
+  }
+  
+  .vision-subtext {
+    font-size: 0.95rem;
+  }
+  
+  .vision-contact-section {
+    padding: 30px;
+  }
+  
+  .cta-question {
+    font-size: 1.2rem;
+  }
+  
+  .contact-button {
+    padding: 17px 40px;
+    font-size: 1.15rem;
+    max-width: 200px;
+  }
+  
+  .image-caption {
+    font-size: 0.9rem;
+    padding: 8px 15px;
+  }
+}
+
+@media (max-width: 576px) {
+  .vision-section {
+    padding: 50px 15px;
+  }
+  
+  .vision-images {
+    height: 350px;
+  }
+  
+  .vision-image-stack {
+    height: 320px;
+  }
+  
+  .main-vision-wrapper {
+    width: 220px;
+    height: 260px;
+  }
+  
+  .overlay-vision-wrapper {
+    width: 190px;
+    height: 220px;
+  }
+  
+  .vision-title {
+    font-size: 2.2rem;
+  }
+  
+  .vision-slogan {
+    font-size: 1.3rem;
+  }
+  
+  .vision-subtext {
+    font-size: 0.9rem;
+  }
+  
+  .vision-contact-section {
+    padding: 25px;
+  }
+  
+  .cta-question {
+    font-size: 1.1rem;
+  }
+  
+  .contact-button {
+    padding: 16px 38px;
+    font-size: 1.1rem;
+    max-width: 190px;
+  }
+}
+
+@media (max-width: 480px) {
+  .vision-title {
+    font-size: 2rem;
+  }
+  
+  .vision-slogan {
+    font-size: 1.2rem;
+  }
+  
+  .vision-subtext {
+    font-size: 0.85rem;
+  }
+  
+  .main-vision-wrapper {
+    width: 180px;
+    height: 220px;
+  }
+  
+  .overlay-vision-wrapper {
+    width: 150px;
+    height: 180px;
+  }
+  
+  .vision-image-stack {
+    height: 280px;
+  }
+  
+  .cta-question {
+    font-size: 1.05rem;
+  }
+  
+  .contact-button {
+    padding: 15px 35px;
+    font-size: 1.05rem;
+    max-width: 180px;
+  }
+}

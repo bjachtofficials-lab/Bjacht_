@@ -1,0 +1,705 @@
+.footer {
+  background-color: #0a192f;
+  color: #ffffff;
+  padding: 30px 80px 20px;
+  font-family: 'Segoe UI', sans-serif;
+  width: 100%;
+  position: relative;
+}
+
+.footer-top-line {
+  height: 3px;
+  background: linear-gradient(90deg, #4da6ff, #3399ff, #4da6ff);
+  margin: 0 -80px 40px;
+  position: relative;
+}
+
+.footer-top-line::before {
+  content: '';
+  position: absolute;
+  top: -1px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.footer-content {
+  width: 100%;
+}
+
+.newsletter-box-big {
+  background: linear-gradient(135deg, #1a2a4a 0%, #0a192f 100%);
+  border-radius: 15px;
+  padding: 40px;
+  margin-bottom: 50px;
+  border: 1px solid #2d3748;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.newsletter-content-big {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.newsletter-logo-big {
+  flex-shrink: 0;
+}
+
+.big-logo {
+  height: 120px;
+  width: auto;
+  max-width: 250px;
+  object-fit: contain;
+  filter: brightness(1.1);
+}
+
+.newsletter-form-section-big {
+  flex: 1;
+}
+
+.newsletter-title-big {
+  font-size: 32px;
+  color: #4da6ff;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.newsletter-description {
+  color: #d1d5db;
+  margin-bottom: 25px;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.newsletter-form-big {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+  max-width: 600px;
+}
+
+.newsletter-input-big {
+  flex: 1;
+  padding: 18px 25px;
+  border: none;
+  border-radius: 8px 0 0 8px;
+  outline: none;
+  font-size: 16px;
+  background: #1a2a3a;
+  color: white;
+  border: 2px solid #2d3748;
+  transition: all 0.3s ease;
+  height: 55px;
+}
+
+.newsletter-input-big:focus {
+  border-color: #4da6ff;
+  background: #0a192f;
+  box-shadow: 0 0 0 3px rgba(77, 166, 255, 0.2);
+}
+
+.newsletter-input-big::placeholder {
+  color: #a0a0a0;
+}
+
+.subscribe-btn-big {
+  padding: 0 40px;
+  border: none;
+  background: linear-gradient(135deg, #4da6ff 0%, #3399ff 100%);
+  color: white;
+  font-weight: 700;
+  font-size: 17px;
+  cursor: pointer;
+  border-radius: 0 8px 8px 0;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  min-width: 160px;
+  height: 55px;
+}
+
+.subscribe-btn-big:hover {
+  background: linear-gradient(135deg, #3399ff 0%, #1a8cff 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(52, 152, 219, 0.4);
+}
+
+.newsletter-messages-big {
+  min-height: 35px;
+  margin-top: 15px;
+}
+
+.success-container {
+  animation: slideIn 0.5s ease;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.success-message-big {
+  color: #4ade80;
+  font-size: 18px;
+  margin: 0 0 15px 0;
+  padding: 12px 20px;
+  background: rgba(74, 222, 128, 0.1);
+  border-radius: 8px;
+  display: block;
+  border: 1px solid rgba(74, 222, 128, 0.3);
+}
+
+.error-message-big {
+  color: #f87171;
+  font-size: 16px;
+  margin: 0;
+  padding: 10px 20px;
+  background: rgba(248, 113, 113, 0.1);
+  border-radius: 8px;
+  display: inline-block;
+  animation: fadeIn 0.3s ease;
+  border: 1px solid rgba(248, 113, 113, 0.3);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.youtube-subscribe-option {
+  background: rgba(255, 0, 0, 0.1);
+  border-radius: 10px;
+  padding: 20px;
+  border: 1px solid rgba(255, 0, 0, 0.2);
+  margin-top: 10px;
+  animation: slideIn 0.6s ease 0.2s both;
+}
+
+.youtube-invite {
+  color: #ff6b6b;
+  font-size: 16px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.youtube-subscribe-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 15px 25px;
+  background: linear-gradient(135deg, #ff0000, #cc0000);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.youtube-subscribe-btn:hover {
+  background: linear-gradient(135deg, #cc0000, #990000);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(255, 0, 0, 0.3);
+}
+
+.youtube-icon {
+  font-size: 20px;
+}
+
+.footer-columns {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px; /* گپ کم کیا */
+  margin-bottom: 50px;
+}
+
+.column {
+  padding: 0 15px;
+}
+
+.column h4 {
+  margin-bottom: 20px; /* کم کیا */
+  color: #4da6ff;
+  font-size: 22px;
+  font-weight: 600;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.column h4::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 40px;
+  height: 3px;
+  background: #4da6ff;
+  border-radius: 2px;
+}
+
+.column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.column ul li {
+  margin-bottom: 12px; /* کم کیا */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #d1d5db;
+  font-size: 16px; /* تھوڑا چھوٹا */
+  padding: 2px 0;
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+
+.column ul li:hover {
+  color: #4da6ff;
+  transform: translateX(8px);
+}
+
+.column ul li::before {
+  content: '→';
+  position: absolute;
+  left: -20px;
+  opacity: 0;
+  transition: all 0.3s ease;
+  color: #4da6ff;
+}
+
+.column ul li:hover::before {
+  opacity: 1;
+  left: -15px;
+}
+
+/* Follow Us والا کالم پیچھے کیا */
+.follow-us-column {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+.follow-us-column h4 {
+  margin-bottom: 15px; /* کم کیا */
+}
+
+.follow-us-column h4::after {
+  display: none;
+}
+
+/* سوشل آئیکنز - فاصلے کم کئے اور سائز چھوٹے کئے */
+.social-icons {
+  display: flex;
+  flex-wrap: nowrap; /* wrap نہیں ہونے دیں گے */
+  gap: 8px; /* بہت کم فاصلہ */
+  margin-top: 5px;
+  justify-content: flex-start;
+  overflow: hidden; /* overflow کو کنٹرول کریں */
+}
+
+.social-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px; /* چھوٹا سائز */
+  height: 40px; /* چھوٹا سائز */
+  border-radius: 6px;
+  background: linear-gradient(135deg, #1a2a4a 0%, #0a192f 100%);
+  color: #ffffff;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border: 1px solid #2d3748;
+  flex-shrink: 0; /* سکڑنے نہیں دیں گے */
+  min-width: 40px; /* minimum width */
+}
+
+.social-icon:hover {
+  background: #4da6ff;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(52, 152, 219, 0.3);
+  border-color: #4da6ff;
+}
+
+.social-icon svg {
+  width: 18px; /* آئیکن سائز چھوٹا کیا */
+  height: 18px; /* آئیکن سائز چھوٹا کیا */
+}
+
+.company-details {
+  background: #1a2a3a;
+  border-radius: 12px;
+  padding: 30px;
+  margin-bottom: 30px;
+  border: 1px solid #2d3748;
+}
+
+.bank-info {
+  margin-bottom: 20px;
+}
+
+.bank-info p {
+  color: #ffffff;
+  font-size: 16px;
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.bank-info strong {
+  color: #4da6ff;
+  font-weight: 600;
+}
+
+.membership-info {
+  margin-bottom: 25px;
+}
+
+.membership-info p {
+  color: #d1d5db;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.share-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #2d3748;
+}
+
+.share-title {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.share-icons {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.share-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #1a2a4a 0%, #0a192f 100%);
+  color: #ffffff;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border: 1px solid #2d3748;
+  cursor: pointer;
+  padding: 0;
+  border: none;
+}
+
+.share-icon:hover {
+  background: #4da6ff;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(52, 152, 219, 0.3);
+  border-color: #4da6ff;
+}
+
+.share-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 25px;
+  border-top: 1px solid #2d3748;
+  font-size: 15px;
+  color: #a0a0a0;
+}
+
+[dir="rtl"] .column h4::after {
+  left: auto;
+  right: 0;
+}
+
+[dir="rtl"] .column ul li:hover {
+  transform: translateX(-8px);
+}
+
+[dir="rtl"] .column ul li::before {
+  content: '←';
+  left: auto;
+  right: -20px;
+}
+
+[dir="rtl"] .column ul li:hover::before {
+  left: auto;
+  right: -15px;
+}
+
+[dir="rtl"] .newsletter-form-big {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .newsletter-input-big {
+  border-radius: 0 8px 8px 0;
+}
+
+[dir="rtl"] .subscribe-btn-big {
+  border-radius: 8px 0 0 8px;
+}
+
+[dir="rtl"] .social-icons {
+  justify-content: flex-start;
+}
+
+@media (max-width: 1200px) {
+  .footer {
+    padding: 25px 40px 15px;
+  }
+  
+  .footer-top-line {
+    margin: 0 -40px 30px;
+    width: calc(100% + 80px);
+  }
+  
+  .newsletter-content-big {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+  
+  .big-logo {
+    height: 90px;
+  }
+  
+  .newsletter-form-big {
+    max-width: 100%;
+  }
+  
+  .footer-columns {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px; /* mobile پر اور کم */
+  }
+  
+  .youtube-subscribe-btn {
+    padding: 12px 20px;
+  }
+  
+  .social-icons {
+    justify-content: center;
+  }
+  
+  .social-icon {
+    width: 38px;
+    height: 38px;
+  }
+}
+
+@media (max-width: 992px) {
+  .footer-columns {
+    grid-template-columns: repeat(2, 1fr); /* medium screens پر 2 columns */
+  }
+  
+  .follow-us-column {
+    grid-column: span 2; /* پورے width لے لے */
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  .social-icons {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 20px 20px 15px;
+  }
+  
+  .footer-top-line {
+    margin: 0 -20px 25px;
+    width: calc(100% + 40px);
+  }
+  
+  .newsletter-box-big {
+    padding: 30px 20px;
+    margin-bottom: 40px;
+  }
+  
+  .newsletter-title-big {
+    font-size: 26px;
+  }
+  
+  .newsletter-description {
+    font-size: 16px;
+  }
+  
+  .newsletter-form-big {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .newsletter-input-big {
+    width: 100%;
+    border-radius: 8px;
+  }
+  
+  .subscribe-btn-big {
+    width: 100%;
+    border-radius: 8px;
+  }
+  
+  .big-logo {
+    height: 70px;
+  }
+  
+  .footer-columns {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    text-align: center;
+  }
+  
+  .follow-us-column {
+    grid-column: span 1;
+  }
+  
+  .column h4::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  
+  .column ul li:hover {
+    transform: none;
+  }
+  
+  .column ul li::before {
+    display: none;
+  }
+  
+  .social-icons {
+    justify-content: center;
+    gap: 8px;
+  }
+  
+  .social-icon {
+    width: 36px;
+    height: 36px;
+  }
+  
+  .social-icon svg {
+    width: 16px;
+    height: 16px;
+  }
+  
+  .company-details {
+    padding: 25px;
+  }
+  
+  .share-section {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+  }
+  
+  .youtube-subscribe-option {
+    padding: 15px;
+  }
+  
+  [dir="rtl"] .newsletter-form-big {
+    flex-direction: column;
+  }
+  
+  [dir="rtl"] .newsletter-input-big,
+  [dir="rtl"] .subscribe-btn-big {
+    border-radius: 8px;
+    width: 100%;
+  }
+  
+  [dir="rtl"] .column ul li:hover {
+    transform: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .newsletter-title-big {
+    font-size: 24px;
+  }
+  
+  .big-logo {
+    height: 60px;
+  }
+  
+  .column h4 {
+    font-size: 20px;
+  }
+  
+  .social-icon {
+    width: 34px;
+    height: 34px;
+  }
+  
+  .social-icon svg {
+    width: 14px;
+    height: 14px;
+  }
+  
+  .share-icon {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .share-icon svg {
+    width: 18px;
+    height: 18px;
+  }
+  
+  .bank-info p {
+    font-size: 14px;
+  }
+  
+  .membership-info p {
+    font-size: 15px;
+  }
+  
+  .success-message-big,
+  .error-message-big {
+    font-size: 14px;
+    padding: 10px 15px;
+  }
+  
+  .youtube-invite {
+    font-size: 14px;
+  }
+  
+  .youtube-subscribe-btn {
+    font-size: 14px;
+    padding: 12px 15px;
+  }
+  
+  .social-icons {
+    gap: 6px;
+  }
+}

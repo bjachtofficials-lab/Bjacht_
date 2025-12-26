@@ -1,0 +1,397 @@
+{
+  "navbar": {
+    "home": "Home",
+    "about": "Over Ons",
+    "purchase": "Aankoop",
+    "rental": "Verhuur",
+    "events": "Evenementen",
+    "job_offer": "Vacature",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title_line1": "HET BESTE",
+    "title_line2": "OF NIETS",
+    "subtitle": "Heeft u zin in rust en kalmte en bent u niet geïnteresseerd in klassieke toeristische trips?",
+    "description1": "Als u wilt ontspannen en klassieke sightseeingtrips u niet aanspreken, stellen we een eenvoudige en originele oplossing voor: verwerv uw eigen jacht om te gaan waar u wilt, wanneer u wilt.",
+    "dynamic_innovative": "Dynamisch en innovatief",
+    "company_name": "Bjacht",
+    "company_description": "biedt de verkoop en verhuur van jachten aan alle oceaanliefhebbers. We opereren op vijf continenten dankzij onze verschillende partners over de hele wereld.",
+    "cta_button": "Maak een afspraak"
+  },
+  "yachts": {
+    "sale": {
+      "tag": "Jachten te koop",
+      "title": "Blader gerust door onze catalogus",
+      "description": "Vind de jacht die bij u past en maak gebruik van het deskundige advies van onze experts, die volledig tot uw beschikking staan.",
+      "discover": "Ontdek →",
+      "modal_title": "Luxe Jachten Te Koop",
+      "alfamarine_description": "Luxe superjacht met moderne voorzieningen",
+      "babro_description": "Italiaans vakmanschap met open cockpit",
+      "sunreef_description": "Milieuvriendelijk catamaran luxe",
+      "sanlorenzo_description": "Explorer jacht met uitzonderlijk bereik",
+      "riviera_description": "Veelzijdige SUV van de zee",
+      "azimut_description": "Moderne flybridge met panoramisch uitzicht"
+    },
+    "rent": {
+      "tag": "Jachten te huur",
+      "title": "Jachtverhuur is de perfecte oplossing",
+      "description": "Voor een reis met familie of vrienden om te genieten van uw eilandvakanties, nieuwe landschappen te ontdekken of te gaan duiken.",
+      "discover": "Ontdek →",
+      "modal_title": "Premium Jachten Te Huur",
+      "catamaran_description": "Perfect voor familievakanties",
+      "motor_yacht_description": "Ruime motorjacht",
+      "sailing_yacht_description": "Traditionele zeilervaring",
+      "superyacht_description": "Ultieme luxe ervaring",
+      "fishing_boat_description": "Volledig uitgerust voor vissen",
+      "speedboat_description": "Perfect voor snelle trips"
+    },
+    "specs": {
+      "length": "LENGTE",
+      "guests": "GASTEN",
+      "cabin": "KAJUIT",
+      "cabins": "KAJUITEN",
+      "year": "JAAR",
+      "daily": "DAGELIJKS",
+      "weekly": "WEEKELIJKS",
+      "half_day": "HALVE DAG",
+      "day_use": "DAGGEBRUIK"
+    },
+    "status": {
+      "for_sale": "TE KOOP",
+      "for_rent": "TE HUUR"
+    },
+    "boat_names": {
+      "sale": {
+        "alfamarine": "Alfamarine 140 Superjacht",
+        "babro": "Babro Tridente 55 Open Cockpit",
+        "sunreef": "Sunreef 80 Power",
+        "sanlorenzo": "SanLorenzo 500EXP",
+        "riviera": "Riviera 505 SUV",
+        "azimut": "Azimut 70 Flybridge"
+      },
+      "rent": {
+        "catamaran": "Luxe Catamaran 40ft",
+        "motor_yacht": "Motorjacht 60ft",
+        "sailing_yacht": "Zeiljacht 45ft",
+        "superyacht": "Superjacht 100ft",
+        "fishing_boat": "Visboot 35ft",
+        "speedboat": "Speedboot 28ft"
+      }
+    }
+  },
+  "booking_modal": {
+    "title": "Maak Uw Afspraak",
+    "name": "Volledige Naam *",
+    "email": "E-mailadres *",
+    "phone": "Telefoonnummer",
+    "service": "Geïnteresseerde Dienst *",
+    "select_service": "Selecteer een service",
+    "charter": "Jachtverhuur",
+    "purchase": "Jachtaankoop",
+    "consultation": "Consultatie",
+    "date": "Voorkeursdatum *",
+    "message": "Aanvullende Informatie",
+    "submit": "Verzend Afspraakverzoek",
+    "success_title": "Afspraak Aangevraagd!",
+    "success_message": "Bedankt voor uw boekingsverzoek. We nemen binnenkort contact met u op om uw afspraak te bevestigen."
+  },
+  "footer": {
+    "newsletter_title": "Abonneer op onze nieuwsbrief",
+    "newsletter_description": "Blijf op de hoogte van onze laatste aanbiedingen, evenementen en vacatures",
+    "newsletter_placeholder": "Voer uw e-mailadres in",
+    "newsletter_button": "Nu abonneren",
+    "newsletter_success": "✓ Bedankt voor het abonneren op de nieuwsbrief!",
+    "newsletter_error": "✗ Oeps! Er is een fout opgetreden bij uw registratie.",
+    "youtube_invite": "Abonneer je ook op ons YouTube-kanaal voor meer updates!",
+    "youtube_button": "Abonneren op YouTube",
+    "quick_links": "Snelle links",
+    "company": "Bedrijf",
+    "follow_us": "Volg ons",
+    "home": "Home",
+    "about": "Over Ons",
+    "purchase": "Aankoop",
+    "rental": "Verhuur",
+    "events": "Evenementen",
+    "job_offer": "Vacature",
+    "contact": "Contact",
+    "member_nautibel": "Lid van Nautibel en BECI",
+    "bizz_online": "Bizz Online aangedreven door Proximus",
+    "share_by": "Delen via:",
+    "copyright": "© 2025 Bjacht. Alle rechten voorbehouden."
+  },
+  "about": {
+    "title": "Over Ons",
+    "company_name": "Bjacht",
+    "established": "OPGERICHT",
+    "founded_text": "Opgericht in maart 2020, vertegenwoordigt Bjacht het hoogtepunt van luxe jachtbemiddeling.",
+    "main_text": "Bjacht heeft zich onderscheiden als een vooraanstaande dealer voor 's werelds meest gerenommeerde jachtmerken. Als een van de toonaangevende jachtbemiddelingsbedrijven in België, specialiseren we ons in wereldwijde verkoop en charterdiensten, en bouwen we duurzame relaties op door uitzonderlijke after-sales ondersteuning.",
+    "expansion_text": "In 2021 breidden we onze portefeuille uit met een exclusieve selectie prestigieuze jachtmerken, waarmee we onze positie in de luxe maritieme markt verder versterkten.",
+    "mission": {
+      "title": "Missie",
+      "paragraph1": "Wij specialiseren ons in de verkoop en verhuur van luxe jachten. Ons team van experts staat tot uw dienst en is volledig toegewijd aan het vervullen van uw dromen en wensen. Wij bieden onze klanten een breed scala aan luxe jachten.",
+      "paragraph2": "Ons team voorziet in de behoeften van klanten voor kwaliteitsjachten en boten en biedt een uitgebreide service om kwaliteit, veiligheid en prestaties te garanderen die tot klanttevredenheid zullen leiden."
+    },
+    "vision": {
+      "title": "Visie",
+      "slogan": "Wereldleider worden in de bemiddeling en concessie van kwaliteitsjachten en boten.",
+      "subtext": "Neem dan contact met ons op per telefoon of via het contactformulier. Neem ook contact met ons op als u een virtuele rondleiding van de boten wilt.",
+      "cta_question": "Heeft u advies nodig van onze experts?",
+      "contact_button": "Contact"
+    }
+  },
+  "purchase_section": {
+    "title": "Ontdek uw droomjacht",
+    "main_text": "Blader gerust door onze catalogus om de jacht te vinden die bij u past en maak gebruik van het deskundige advies van onze experts.",
+    "dream_title": "Vindt u niet het model van uw dromen?",
+    "dream_text1": "Grootte, voorzieningen of uitrusting: vertel ons hoe u uw toekomstige jacht zich voorstelt.",
+    "dream_text2": "Onze agenten zullen al uw eisen in overweging nemen en jachtmodellen voorstellen die zijn aangepast aan uw smaak. Trouw aan het motto",
+    "dream_motto": "\"Het beste of niets\"",
+    "dream_text3": "maken wij uw tevredenheid onze belangrijkste motivatie.",
+    "contact_button": "Contacteer ons"
+  },
+  "yacht_cards": {
+    "title": "Uitgelichte jachten",
+    "make_inquiry": "Vraag informatie aan",
+    "yachts": [
+      {
+        "name": "Alfamarine 140 Superjacht",
+        "price": "3.900.056 €"
+      },
+      {
+        "name": "Babro Tridente 43 / 50 / 55 Open Cockpit OC",
+        "price": "prijs op aanvraag"
+      },
+      {
+        "name": "Azimut-Benetti Christina Onassis",
+        "price": "Verkocht"
+      },
+      {
+        "name": "Sunreef 80 Power",
+        "price": "prijs op aanvraag"
+      },
+      {
+        "name": "Sunreef Supreme 68 Power",
+        "price": "prijs op aanvraag"
+      },
+      {
+        "name": "Orlinski 2600",
+        "price": "Op aanvraag"
+      },
+      {
+        "name": "SanLorenzo 500EXP M/Y LARS",
+        "price": "29.900.000 € excl. BTW"
+      },
+      {
+        "name": "Buehler Turbocraft Silverfin",
+        "price": "€295.000 exclusief belastingen"
+      },
+      {
+        "name": "Riviera 505 SUV",
+        "price": "Prijs op aanvraag"
+      }
+    ]
+  },
+  "rental": {
+    "header_title": "Aarzel niet om voor een alternatief te kiezen.",
+    "header_subtitle": "Is het kopen van een jacht een te radicale beslissing voor u?",
+    "header_description": "Jachtverhuur is de perfecte oplossing voor een reis met familie of vrienden om te genieten van uw eilandvakanties, nieuwe landschappen te ontdekken of te gaan duiken.",
+    "yacht_corsario": "Corsario",
+    "yacht_corsario_price": "vanaf € 66.670",
+    "yacht_lupus_mare": "Lupus Mare",
+    "yacht_lupus_mare_price": "€74.500 per week",
+    "contact_for_booking": "Contact voor boeking",
+    "footer_text": "Jachtreizen stellen u in staat om kleine hoekjes van het paradijs te bezoeken terwijl u geniet van de luxe en het comfort die onze jachtverhuurboten bieden, die perfect zijn uitgerust.",
+    "contact_button": "Contacteer ons →",
+    "extra_text": "Neem dan contact met ons op per telefoon of via het contactformulier.",
+    "virtual_tour": "virtuele tour",
+    "extra_text2": "Neem ook contact met ons op als u een",
+    "extra_text3": "van de boten wilt.",
+    "expert_question": "Heeft u advies nodig van onze experts?",
+    "expert_button": "Contact →"
+  },
+  "contact": {
+    "title": "Neem contact met ons op",
+    "subtitle": "Neem contact op met ons team in België of Frankrijk voor eventuele vragen of ondersteuning",
+    "locations": "Onze locaties",
+    "write_to_us": "Schrijf ons",
+    "form_subtitle": "We reageren binnen 24 uur",
+    "first_name": "Voornaam *",
+    "last_name": "Achternaam *",
+    "email": "E-mailadres *",
+    "phone": "Telefoonnummer *",
+    "message": "Uw bericht *",
+    "message_placeholder": "Uw bericht hier...",
+    "required_note": "* Verplichte velden",
+    "send_message": "Bericht verzenden",
+    "sending": "Verzenden...",
+    "success_title": "Bedankt!",
+    "success_message": "Bedankt voor uw bericht. We nemen zo spoedig mogelijk contact met u op.",
+    "error_title": "Verzendfout",
+    "error_message": "Oeps! Er is een fout opgetreden bij het verzenden van uw bericht. Probeer het later opnieuw.",
+    "locations_list": [
+      {
+        "id": 1,
+        "name": "Belgisch kantoor",
+        "address": "Rue de Genève 10, bus 36, 1140 Evere",
+        "contact_person": "Kadhem Belarbi",
+        "phone": "+32 465 10 73 84"
+      },
+      {
+        "id": 2,
+        "name": "Frans kantoor",
+        "address": "Résidence Cannes 2000, 29, Boulevard de la Ferrage, 06400 Cannes",
+        "phone": "+33 1 89 32 91 31",
+        "email": "info@katlux.be"
+      }
+    ],
+    "direct_phone": "Direct telefoonnummer",
+    "general_email": "Algemeen e-mailadres",
+    "opening_hours": "Openingstijden",
+    "hours": {
+      "mon_thu": "Ma, Do",
+      "tue_wed": "Di - Wo",
+      "friday": "Vrijdag",
+      "saturday": "Zaterdag",
+      "sunday": "Zondag"
+    },
+    "hours_closed": "Gesloten",
+    "hours_tue_wed_time": "10:00 - 12:00 | 14:00 - 18:00",
+    "hours_friday_time": "10:00 - 12:00 | 14:00 - 16:00",
+    "hours_saturday_time": "10:00 - 15:00",
+    "hours_sunday_time": "11:00 - 13:00"
+  },
+  "cookie_policy": {
+    "title": "Cookiebeleid",
+    "about_cookies": "Over dit cookiebeleid",
+    "about_text1": "Dit cookiebeleid legt uit wat cookies zijn en hoe we ze gebruiken.",
+    "about_text2": "U moet dit beleid lezen om te begrijpen wat cookies zijn, hoe we ze gebruiken, de soorten cookies die we gebruiken, dat wil zeggen de informatie die we met cookies verzamelen en hoe die informatie wordt gebruikt, en hoe u cookievoorkeuren kunt beheren. Voor meer informatie over hoe we uw persoonlijke gegevens gebruiken, opslaan en beschermen, zie ons",
+    "privacy_policy": "privacybeleid",
+    "what_are_cookies": "Wat zijn cookies?",
+    "what_text1": "Cookies zijn",
+    "small_text_files": "kleine tekstbestanden",
+    "what_text2": "die worden gebruikt om kleine stukjes informatie op te slaan.",
+    "what_text3": "Cookies worden op uw apparaat opgeslagen wanneer de website in uw browser wordt geladen. Deze cookies helpen ons om de website goed te laten werken, deze veiliger te maken, een betere gebruikerservaring te bieden, te begrijpen hoe de website werkt en te analyseren wat werkt en wat verbeterd moet worden.",
+    "how_use_cookies": "Hoe gebruiken we cookies?",
+    "how_text1": "Net als de meeste online diensten gebruikt onze website",
+    "first_party": "eigen cookies",
+    "and": "en",
+    "third_party": "cookies van derden",
+    "how_text2": "voor een aantal redenen.",
+    "how_text3": "zijn voornamelijk noodzakelijk voor de goede werking van de website en verzamelen geen persoonlijk identificeerbare informatie van u.",
+    "how_text4": "die op onze websites worden gebruikt, worden voornamelijk gebruikt om te begrijpen hoe de website",
+    "works": "werkt",
+    "how_text5": "hoe u",
+    "interact": "interageert met onze website",
+    "how_text6": "om de",
+    "security": "veiligheid van onze diensten te waarborgen",
+    "how_text7": "om",
+    "ads": "relevante advertenties voor u te bieden",
+    "how_text8": "en in het algemeen om u een",
+    "experience": "betere en verbeterde gebruikerservaring te bieden",
+    "how_text9": "en om",
+    "speed": "uw toekomstige interacties te versnellen",
+    "how_text10": "met onze website.",
+    "types_of_cookies": "Welke soorten cookies gebruiken we?",
+    "types_text": "We gebruiken verschillende soorten cookies om uw ervaring op onze website te verbeteren:",
+    "cookie_types": [
+      {
+        "title": "Essentiële cookies",
+        "description": "Essentieel voor het genieten van alle functies van onze site. Stellen ons in staat gebruikerssessies te onderhouden en beveiligingsbedreigingen te voorkomen. Verzamelen of bewaren geen persoonlijke informatie."
+      },
+      {
+        "title": "Statistische cookies",
+        "description": "Bewaarinformatie over websitebezoekers, bezochte pagina's, bron van bezoek, etc. Helpen ons de websiteprestaties te begrijpen en analyseren en gebieden voor verbetering te identificeren."
+      },
+      {
+        "title": "Marketingcookies",
+        "description": "Gebruikt om advertenties te personaliseren zodat ze betekenisvol voor u zijn. Stellen ons in staat de effectiviteit van advertentiecampagnes te volgen. Kunnen ook worden gebruikt door advertentieproviders van derden."
+      },
+      {
+        "title": "Functionele cookies",
+        "description": "Maken toegang mogelijk tot niet-essentiële functies zoals het embedden van video's of het delen van inhoud op sociale mediaplatforms."
+      },
+      {
+        "title": "Voorkeurscookies",
+        "description": "Helpen uw instellingen en browsevoorkeuren zoals taal op te slaan voor een betere en efficiëntere ervaring bij toekomstige bezoeken."
+      }
+    ],
+    "control_preferences": "Hoe kan ik cookievoorkeuren beheren?",
+    "control_text1": "Verschillende browsers bieden verschillende methoden voor het blokkeren en verwijderen van cookies die door websites worden gebruikt.",
+    "control_text2": "U kunt uw browserinstellingen wijzigen om cookies te blokkeren/verwijderen. Voor meer informatie over het beheren en verwijderen van cookies, bezoek",
+    "wikipedia": "wikipedia.org",
+    "allaboutcookies": "www.allaboutcookies.org",
+    "whatsapp_title": "Neem contact met ons op via WhatsApp",
+    "whatsapp_button": "Bericht via WhatsApp",
+    "whatsapp_note": "Klik om een gesprek te beginnen over ons cookiebeleid"
+  },
+  "events": {
+    "title": "Europese jachtevenementen",
+    "main_title": "Jachtfestival",
+    "date": "Van 06 tot 11 september 2024",
+    "description1": "Sinds 1977 vindt het Jachtfestival elke september plaats in een elegant, luxueus decor in de sprankelende baai van Cannes aan de Franse Rivièra.",
+    "description2": "Als Europa's toonaangevende in-water bootevenement toont het de mooiste jachten en maritieme innovaties van over het hele continent. Ervaar mediterrane luxe op zijn best.",
+    "view_events": "Bekijk Europese evenementen",
+    "hide_events": "Evenementen verbergen",
+    "festivals": [
+      {
+        "id": 1,
+        "title": "Monaco Yacht Show",
+        "description": "Ervaar het toppunt van luxe jachten op 's werelds meest prestigieuze superjachtenshow in Monaco.",
+        "date": "27 - 30 september 2024",
+        "location": "Port Hercules, Monaco"
+      },
+      {
+        "id": 2,
+        "title": "Cannes Yachting Festival",
+        "description": "Europa's belangrijkste in-water bootshow die de nieuwste jachtinnovatie op de Franse Rivièra toont.",
+        "date": "6 - 11 september 2024",
+        "location": "Cannes, Franse Rivièra"
+      },
+      {
+        "id": 3,
+        "title": "Riviera Yacht Experience",
+        "description": "Luxe jachttours langs de adembenemende mediterrane kustlijn van de Franse en Italiaanse Rivièra.",
+        "date": "Mei - Oktober 2024",
+        "location": "Mediterrane kust"
+      }
+    ]
+  },
+  "boot_holland": {
+    "title": "BOOT HOLLAND",
+    "subtitle": "6-9 februari 2025 | Amsterdam",
+    "experience_start": "De Ervaring Begint Hier",
+    "experience_text": "Neem deel aan Europa's belangrijkste winterbootshow met de nieuwste innovaties in jachten, maritieme technologie en watersportuitrusting.",
+    "love_water_sports": "Houdt u van watersport?",
+    "love_text": "Ontdek duizenden boten, van luxe jachten tot familie-cruisers, en ontmoet branche-experts die u willen helpen uw perfecte vaartuig te vinden.",
+    "innovation_inspiration": "Innovatie & Inspiratie",
+    "innovation_text": "Ervaar live demonstraties, test nieuwe uitrusting en krijg deskundig advies over navigatie, onderhoud en maritieme technologie.",
+    "discover_more": "Ontdek Meer Evenementen",
+    "show_less": "Toon Minder",
+    "details": [
+      {
+        "id": 1,
+        "highlight": "WERELDPREMIÈRES",
+        "title": "Exclusieve Boot Premières",
+        "description": "Wees een van de eersten die baanbrekende jachtontwerpen en maritieme innovaties ziet die hun wereldpremière maken op Boot Holland.",
+        "location": "RAI Amsterdam Congrescentrum",
+        "date": "6-9 feb. 2025"
+      },
+      {
+        "id": 2,
+        "highlight": "TECH ZONE",
+        "title": "Maritieme Technologie Expo",
+        "description": "Verken het nieuwste in navigatiesystemen, duurzame maritieme oplossingen en geavanceerde jachttechnologie van toonaangevende fabrikanten.",
+        "location": "Innovatiehal, RAI Amsterdam",
+        "date": "Dagelijks 10:00-18:00"
+      },
+      {
+        "id": 3,
+        "highlight": "WATERSPORT",
+        "title": "Actieve Nautische Ervaring",
+        "description": "Probeer nieuwe watersportuitrusting, woon expertworkshops bij en ervaar de spanning van nautische avonturen in onze testbassins.",
+        "location": "Buiten Marina Gebied",
+        "date": "7-9 feb. 2025"
+      }
+    ]
+  }
+}

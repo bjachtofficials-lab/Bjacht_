@@ -1,0 +1,397 @@
+{
+  "navbar": {
+    "home": "Accueil",
+    "about": "À Propos",
+    "purchase": "Achat",
+    "rental": "Location",
+    "events": "Événements",
+    "job_offer": "Offre d'emploi",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title_line1": "LE MEILLEUR",
+    "title_line2": "OU RIEN",
+    "subtitle": "Êtes-vous d'humeur pour la paix et la tranquillité et les voyages touristiques classiques ne vous intéressent-ils pas?",
+    "description1": "Si vous voulez vous détendre et que les visites touristiques classiques ne vous attirent pas, nous vous proposons une solution simple et originale: acquérir votre propre yacht pour aller où vous voulez, quand vous voulez.",
+    "dynamic_innovative": "Dynamique et innovant",
+    "company_name": "Bjacht",
+    "company_description": "propose la vente et la location de yachts à tous les amoureux de l'océan. Nous opérons sur cinq continents grâce à nos différents partenaires dans le monde.",
+    "cta_button": "Prendre rendez-vous"
+  },
+  "yachts": {
+    "sale": {
+      "tag": "Yachts à vendre",
+      "title": "Parcourez librement notre catalogue",
+      "description": "Trouvez le yacht qui vous convient et profitez des conseils avisés de nos experts, qui sont à votre entière disposition.",
+      "discover": "Découvrir →",
+      "modal_title": "Yachts de Luxe à Vendre",
+      "alfamarine_description": "Superyacht de luxe avec équipements modernes",
+      "babro_description": "Artisanat italien avec cockpit ouvert",
+      "sunreef_description": "Catamaran de luxe écologique",
+      "sanlorenzo_description": "Yacht d'exploration avec autonomie exceptionnelle",
+      "riviera_description": "SUV polyvalent de la mer",
+      "azimut_description": "Flybridge moderne avec vues panoramiques"
+    },
+    "rent": {
+      "tag": "Yachts à louer",
+      "title": "La location de yacht est la solution parfaite",
+      "description": "Pour un voyage en famille ou entre amis pour profiter de vos vacances insulaires, découvrir de nouveaux paysages ou faire de la plongée sous-marine.",
+      "discover": "Découvrir →",
+      "modal_title": "Yachts Premium à Louer",
+      "catamaran_description": "Parfait pour les vacances en famille",
+      "motor_yacht_description": "Yacht à moteur spacieux",
+      "sailing_yacht_description": "Expérience de navigation traditionnelle",
+      "superyacht_description": "Expérience de luxe ultime",
+      "fishing_boat_description": "Entièrement équipé pour la pêche",
+      "speedboat_description": "Parfait pour les excursions rapides"
+    },
+    "specs": {
+      "length": "LONGUEUR",
+      "guests": "INVITÉS",
+      "cabin": "CABINE",
+      "cabins": "CABINES",
+      "year": "ANNÉE",
+      "daily": "QUOTIDIEN",
+      "weekly": "HEBDOMADAIRE",
+      "half_day": "DEMI-JOURNÉE",
+      "day_use": "UTILISATION QUOTIDIENNE"
+    },
+    "status": {
+      "for_sale": "À VENDRE",
+      "for_rent": "À LOUER"
+    },
+    "boat_names": {
+      "sale": {
+        "alfamarine": "Alfamarine 140 Superyacht",
+        "babro": "Babro Tridente 55 Cockpit Ouvert",
+        "sunreef": "Sunreef 80 Power",
+        "sanlorenzo": "SanLorenzo 500EXP",
+        "riviera": "Riviera 505 SUV",
+        "azimut": "Azimut 70 Flybridge"
+      },
+      "rent": {
+        "catamaran": "Catamaran de Luxe 40ft",
+        "motor_yacht": "Yacht à Moteur 60ft",
+        "sailing_yacht": "Yacht à Voile 45ft",
+        "superyacht": "Superyacht 100ft",
+        "fishing_boat": "Bateau de Pêche 35ft",
+        "speedboat": "Hors-bord 28ft"
+      }
+    }
+  },
+  "booking_modal": {
+    "title": "Prenez Rendez-vous",
+    "name": "Nom Complet *",
+    "email": "Adresse Email *",
+    "phone": "Numéro de Téléphone",
+    "service": "Service Intéressé *",
+    "select_service": "Sélectionnez un service",
+    "charter": "Location de Yacht",
+    "purchase": "Achat de Yacht",
+    "consultation": "Consultation",
+    "date": "Date Préférée *",
+    "message": "Informations Supplémentaires",
+    "submit": "Soumettre la Demande de Rendez-vous",
+    "success_title": "Rendez-vous Demandé!",
+    "success_message": "Merci pour votre demande de réservation. Nous vous contacterons bientôt pour confirmer votre rendez-vous."
+  },
+  "footer": {
+    "newsletter_title": "Abonnez-vous à notre newsletter",
+    "newsletter_description": "Restez informé de nos dernières offres, événements et opportunités d'emploi",
+    "newsletter_placeholder": "Entrez votre adresse e-mail",
+    "newsletter_button": "S'abonner maintenant",
+    "newsletter_success": "✓ Merci de vous être abonné à la newsletter !",
+    "newsletter_error": "✗ Oups ! Une erreur s'est produite lors de votre inscription.",
+    "youtube_invite": "Abonnez-vous également à notre chaîne YouTube pour plus de mises à jour !",
+    "youtube_button": "S'abonner sur YouTube",
+    "quick_links": "Liens rapides",
+    "company": "Entreprise",
+    "follow_us": "Suivez-nous",
+    "home": "Accueil",
+    "about": "À Propos",
+    "purchase": "Achat",
+    "rental": "Location",
+    "events": "Événements",
+    "job_offer": "Offre d'emploi",
+    "contact": "Contact",
+    "member_nautibel": "Membre Nautibel et BECI",
+    "bizz_online": "Bizz Online propulsé par Proximus",
+    "share_by": "Partager par :",
+    "copyright": "© 2025 Bjacht. Tous droits réservés."
+  },
+  "about": {
+    "title": "À Propos",
+    "company_name": "Bjacht",
+    "established": "ÉTABLIE",
+    "founded_text": "Fondée en mars 2020, Bjacht représente le summum du courtage de yachts de luxe.",
+    "main_text": "Bjacht s'est distingué comme un concessionnaire de premier plan pour les marques de yachts les plus renommées au monde. En tant que l'une des principales sociétés de courtage de yachts en Belgique, nous nous spécialisons dans les ventes mondiales et les services de location, construisant des relations durables grâce à un support après-vente exceptionnel.",
+    "expansion_text": "En 2021, nous avons élargi notre portefeuille pour inclure une sélection exclusive de marques de yachts prestigieuses, consolidant ainsi notre position sur le marché maritime de luxe.",
+    "mission": {
+      "title": "Mission",
+      "paragraph1": "Nous nous spécialisons dans la vente et la location de yachts de luxe. Notre équipe d'experts est à votre service et entièrement engagée à réaliser vos rêves et souhaits. Nous offrons à nos clients une large gamme de yachts de luxe.",
+      "paragraph2": "Notre équipe répond aux besoins des clients en matière de yachts et de bateaux de qualité et fournit un service complet pour garantir la qualité, la sécurité et les performances qui mèneront à la satisfaction du client."
+    },
+    "vision": {
+      "title": "Vision",
+      "slogan": "Devenir un leader mondial dans le courtage et la concession de yachts et bateaux de qualité.",
+      "subtext": "Contactez-nous ensuite par téléphone ou via le formulaire de contact. Contactez-nous également si vous souhaitez une visite virtuelle des bateaux.",
+      "cta_question": "Avez-vous besoin des conseils de nos experts?",
+      "contact_button": "Contact"
+    }
+  },
+  "purchase_section": {
+    "title": "Découvrez votre yacht de rêve",
+    "main_text": "Parcourez librement notre catalogue pour trouver le yacht qui vous convient et profitez des conseils avisés de nos experts.",
+    "dream_title": "Vous ne trouvez pas le modèle de vos rêves ?",
+    "dream_text1": "Taille, fournitures ou équipement : dites-nous comment vous imaginez votre futur yacht.",
+    "dream_text2": "Nos agents prendront en compte toutes vos exigences et proposeront des modèles de yachts adaptés à vos goûts. Fidèles à la devise",
+    "dream_motto": "\"Le meilleur ou rien\"",
+    "dream_text3": "nous faisons de votre satisfaction notre principale motivation.",
+    "contact_button": "Contactez-nous"
+  },
+  "yacht_cards": {
+    "title": "Yachts en vedette",
+    "make_inquiry": "Faire une demande",
+    "yachts": [
+      {
+        "name": "Alfamarine 140 Superyacht",
+        "price": "3.900.056 €"
+      },
+      {
+        "name": "Babro Tridente 43 / 50 / 55 Cockpit Ouvert OC",
+        "price": "prix sur demande"
+      },
+      {
+        "name": "Azimut-Benetti Christina Onassis",
+        "price": "Vendu"
+      },
+      {
+        "name": "Sunreef 80 Power",
+        "price": "prix sur demande"
+      },
+      {
+        "name": "Sunreef Supreme 68 Power",
+        "price": "prix sur demande"
+      },
+      {
+        "name": "Orlinski 2600",
+        "price": "Sur demande"
+      },
+      {
+        "name": "SanLorenzo 500EXP M/Y LARS",
+        "price": "29.900.000 € HT"
+      },
+      {
+        "name": "Buehler Turbocraft Silverfin",
+        "price": "295 000 € hors taxes"
+      },
+      {
+        "name": "Riviera 505 SUV",
+        "price": "Prix sur demande"
+      }
+    ]
+  },
+  "rental": {
+    "header_title": "N'hésitez pas à opter pour une alternative.",
+    "header_subtitle": "L'achat d'un yacht est-il une décision trop radicale pour vous ?",
+    "header_description": "La location de yacht est la solution parfaite pour un voyage en famille ou entre amis pour profiter de vos vacances insulaires, découvrir de nouveaux paysages ou faire de la plongée sous-marine.",
+    "yacht_corsario": "Corsario",
+    "yacht_corsario_price": "à partir de 66 670 €",
+    "yacht_lupus_mare": "Lupus Mare",
+    "yacht_lupus_mare_price": "74 500 € par semaine",
+    "contact_for_booking": "Contact pour réservation",
+    "footer_text": "Les croisières en yacht vous permettent de visiter de petits coins de paradis tout en profitant du luxe et du confort offerts par nos bateaux de location de yachts, parfaitement équipés.",
+    "contact_button": "Contactez-nous →",
+    "extra_text": "Contactez-nous ensuite par téléphone ou via le formulaire de contact.",
+    "virtual_tour": "visite virtuelle",
+    "extra_text2": "Contactez-nous également si vous souhaitez une",
+    "extra_text3": "des bateaux.",
+    "expert_question": "Avez-vous besoin des conseils de nos experts ?",
+    "expert_button": "Contact →"
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "subtitle": "Contactez notre équipe en Belgique ou en France pour toute demande ou assistance",
+    "locations": "Nos emplacements",
+    "write_to_us": "Écrivez-nous",
+    "form_subtitle": "Nous répondrons dans les 24 heures",
+    "first_name": "Prénom *",
+    "last_name": "Nom *",
+    "email": "Adresse e-mail *",
+    "phone": "Numéro de téléphone *",
+    "message": "Votre message *",
+    "message_placeholder": "Votre message ici...",
+    "required_note": "* Champs obligatoires",
+    "send_message": "Envoyer le message",
+    "sending": "Envoi en cours...",
+    "success_title": "Merci !",
+    "success_message": "Merci de nous avoir contactés. Nous reviendrons vers vous dès que possible.",
+    "error_title": "Erreur d'envoi",
+    "error_message": "Oups ! Une erreur s'est produite lors de l'envoi de votre message. Veuillez réessayer plus tard.",
+    "locations_list": [
+      {
+        "id": 1,
+        "name": "Bureau Belgique",
+        "address": "Rue de Genève 10, boîte 36, 1140 Evere",
+        "contact_person": "Kadhem Belarbi",
+        "phone": "+32 465 10 73 84"
+      },
+      {
+        "id": 2,
+        "name": "Bureau France",
+        "address": "Résidence Cannes 2000, 29, Boulevard de la Ferrage, 06400 Cannes",
+        "phone": "+33 1 89 32 91 31",
+        "email": "info@katlux.be"
+      }
+    ],
+    "direct_phone": "Téléphone direct",
+    "general_email": "E-mail général",
+    "opening_hours": "Heures d'ouverture",
+    "hours": {
+      "mon_thu": "Lun, Jeu",
+      "tue_wed": "Mar - Mer",
+      "friday": "Vendredi",
+      "saturday": "Samedi",
+      "sunday": "Dimanche"
+    },
+    "hours_closed": "Fermé",
+    "hours_tue_wed_time": "10:00 - 12:00 | 14:00 - 18:00",
+    "hours_friday_time": "10:00 - 12:00 | 14:00 - 16:00",
+    "hours_saturday_time": "10:00 - 15:00",
+    "hours_sunday_time": "11:00 - 13:00"
+  },
+  "cookie_policy": {
+    "title": "Politique des cookies",
+    "about_cookies": "À propos de cette politique des cookies",
+    "about_text1": "Cette politique des cookies explique ce que sont les cookies et comment nous les utilisons.",
+    "about_text2": "Vous devriez lire cette politique pour comprendre ce que sont les cookies, comment nous les utilisons, les types de cookies que nous utilisons, c'est-à-dire les informations que nous collectons avec les cookies et comment ces informations sont utilisées, et comment contrôler les préférences en matière de cookies. Pour plus d'informations sur la façon dont nous utilisons, stockons et protégeons vos données personnelles, consultez notre",
+    "privacy_policy": "politique de confidentialité",
+    "what_are_cookies": "Que sont les cookies ?",
+    "what_text1": "Les cookies sont",
+    "small_text_files": "de petits fichiers texte",
+    "what_text2": "qui sont utilisés pour stocker de petits morceaux d'information.",
+    "what_text3": "Les cookies sont stockés sur votre appareil lorsque le site web est chargé dans votre navigateur. Ces cookies nous aident à faire fonctionner correctement le site web, à le rendre plus sécurisé, à fournir une meilleure expérience utilisateur, à comprendre le fonctionnement du site web et à analyser ce qui fonctionne et ce qui doit être amélioré.",
+    "how_use_cookies": "Comment utilisons-nous les cookies ?",
+    "how_text1": "Comme la plupart des services en ligne, notre site web utilise",
+    "first_party": "les cookies internes",
+    "and": "et",
+    "third_party": "les cookies tiers",
+    "how_text2": "pour plusieurs raisons.",
+    "how_text3": "sont principalement nécessaires au bon fonctionnement du site web et ne collectent aucune information personnellement identifiable vous concernant.",
+    "how_text4": "utilisés sur nos sites web servent principalement à comprendre comment le site web",
+    "works": "fonctionne",
+    "how_text5": "comment vous",
+    "interact": "interagissez avec notre site web",
+    "how_text6": "pour assurer la",
+    "security": "sécurité de nos services",
+    "how_text7": "pour fournir des",
+    "ads": "publicités pertinentes pour vous",
+    "how_text8": "et globalement pour vous fournir une",
+    "experience": "meilleure et améliorée expérience utilisateur",
+    "how_text9": "et pour",
+    "speed": "accélérer vos interactions futures",
+    "how_text10": "avec notre site web.",
+    "types_of_cookies": "Quels types de cookies utilisons-nous ?",
+    "types_text": "Nous utilisons différents types de cookies pour améliorer votre expérience sur notre site web :",
+    "cookie_types": [
+      {
+        "title": "Cookies essentiels",
+        "description": "Essentiels pour profiter de toutes les fonctionnalités de notre site. Nous permettent de maintenir les sessions des utilisateurs et de prévenir les menaces de sécurité. Ne collectent ni ne stockent aucune information personnelle."
+      },
+      {
+        "title": "Cookies statistiques",
+        "description": "Stockent des informations sur les visiteurs du site, les pages visitées, la source de la visite, etc. Nous aident à comprendre et à analyser les performances du site et à identifier les domaines à améliorer."
+      },
+      {
+        "title": "Cookies marketing",
+        "description": "Utilisés pour personnaliser les publicités afin qu'elles soient significatives pour vous. Nous permettent de suivre l'efficacité des campagnes publicitaires. Peuvent également être utilisés par des prestataires publicitaires tiers."
+      },
+      {
+        "title": "Cookies fonctionnels",
+        "description": "Permettent d'accéder à des fonctionnalités non essentielles comme l'intégration de vidéos ou le partage de contenu sur les plateformes de médias sociaux."
+      },
+      {
+        "title": "Cookies de préférences",
+        "description": "Aident à sauvegarder vos paramètres et préférences de navigation comme la langue pour une expérience meilleure et plus efficace lors des visites futures."
+      }
+    ],
+    "control_preferences": "Comment puis-je contrôler les préférences en matière de cookies ?",
+    "control_text1": "Différents navigateurs offrent différentes méthodes pour bloquer et supprimer les cookies utilisés par les sites web.",
+    "control_text2": "Vous pouvez modifier les paramètres de votre navigateur pour bloquer/supprimer les cookies. Pour en savoir plus sur la façon de gérer et de supprimer les cookies, visitez",
+    "wikipedia": "wikipedia.org",
+    "allaboutcookies": "www.allaboutcookies.org",
+    "whatsapp_title": "Contactez-nous sur WhatsApp",
+    "whatsapp_button": "Message sur WhatsApp",
+    "whatsapp_note": "Cliquez pour démarrer une conversation sur notre politique des cookies"
+  },
+  "events": {
+    "title": "Événements nautiques européens",
+    "main_title": "Festival nautique",
+    "date": "Du 06 au 11 septembre 2024",
+    "description1": "Depuis 1977, le Festival nautique se déroule chaque septembre dans un cadre élégant et luxueux dans la baie étincelante de Cannes sur la Côte d'Azur.",
+    "description2": "En tant que principal événement nautique à flot en Europe, il présente les plus beaux yachts et les innovations maritimes à travers le continent. Vivez le luxe méditerranéen à son meilleur.",
+    "view_events": "Voir les événements européens",
+    "hide_events": "Masquer les événements",
+    "festivals": [
+      {
+        "id": 1,
+        "title": "Monaco Yacht Show",
+        "description": "Vivez l'apogée du yachting de luxe au salon de superyachts le plus prestigieux du monde à Monaco.",
+        "date": "27 - 30 septembre 2024",
+        "location": "Port Hercule, Monaco"
+      },
+      {
+        "id": 2,
+        "title": "Festival de Cannes Yachting",
+        "description": "Principal salon nautique à flot d'Europe présentant les dernières innovations en matière de yachting sur la Côte d'Azur.",
+        "date": "6 - 11 septembre 2024",
+        "location": "Cannes, Côte d'Azur"
+      },
+      {
+        "id": 3,
+        "title": "Expérience Riviera Yacht",
+        "description": "Croisières de luxe en yacht le long de la côte méditerranéenne époustouflante de la Riviera française et italienne.",
+        "date": "Mai - Octobre 2024",
+        "location": "Côte méditerranéenne"
+      }
+    ]
+  },
+  "boot_holland": {
+    "title": "BOOT HOLLANDE",
+    "subtitle": "6-9 février 2025 | Amsterdam",
+    "experience_start": "L'expérience commence ici",
+    "experience_text": "Rejoignez le plus grand salon nautique d'hiver en Europe présentant les dernières innovations en matière de yachting, de technologie marine et d'équipements de sports nautiques.",
+    "love_water_sports": "Vous aimez les sports nautiques ?",
+    "love_text": "Découvrez des milliers de bateaux, des yachts de luxe aux bateaux de croisière familiaux, et rencontrez des experts du secteur prêts à vous aider à trouver votre navire parfait.",
+    "innovation_inspiration": "Innovation & Inspiration",
+    "innovation_text": "Vivez des démonstrations en direct, testez de nouveaux équipements et obtenez des conseils d'experts sur la navigation, l'entretien et la technologie maritime.",
+    "discover_more": "Découvrir plus d'événements",
+    "show_less": "Afficher moins",
+    "details": [
+      {
+        "id": 1,
+        "highlight": "PREMIÈRES MONDIALES",
+        "title": "Premières exclusives de bateaux",
+        "description": "Soyez parmi les premiers à voir des designs de yachts révolutionnaires et des innovations marines faisant leur première mondiale à Boot Hollande.",
+        "location": "Centre de congrès RAI Amsterdam",
+        "date": "6-9 fév. 2025"
+      },
+      {
+        "id": 2,
+        "highlight": "ZONE TECH",
+        "title": "Exposition de technologie marine",
+        "description": "Explorez les dernières innovations en systèmes de navigation, solutions marines durables et technologie de yacht de pointe des principaux fabricants.",
+        "location": "Hall Innovation, RAI Amsterdam",
+        "date": "Quotidien 10:00-18:00"
+      },
+      {
+        "id": 3,
+        "highlight": "SPORTS NAUTIQUES",
+        "title": "Expérience nautique active",
+        "description": "Testez de nouveaux équipements de sports nautiques, assistez à des ateliers d'experts et vivez le frisson des aventures nautiques dans nos bassins d'essai.",
+        "location": "Zone marina extérieure",
+        "date": "7-9 fév. 2025"
+      }
+    ]
+  }
+}

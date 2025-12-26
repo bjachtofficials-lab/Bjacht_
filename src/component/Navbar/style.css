@@ -1,0 +1,759 @@
+.navbar {
+  background-color: #0a192f;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: all 0.3s ease;
+  padding: 1rem 0;
+}
+
+.navbar-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 2rem;
+  position: relative;
+  height: 80px;
+}
+
+.navbar-logo {
+  position: absolute;
+  left: 2rem;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  z-index: 1002;
+}
+
+.logo-image {
+  height: 120px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+  transition: height 0.3s ease;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1001;
+  background-color: transparent;
+}
+
+.nav-links li {
+  margin: 0;
+}
+
+.nav-links a {
+  color: #b0bec5;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.15rem;
+  padding: 1.3rem 1.6rem;
+  display: block;
+  position: relative;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #f8f9fa;
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 2px;
+  background-color: #3a86ff;
+  transition: all 0.3s ease;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+  width: 80%;
+}
+
+.language-selector-wrapper {
+  position: absolute;
+  right: 2rem;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1003;
+}
+
+.language-selector-current {
+  display: flex;
+  align-items: center;
+  background-color: rgba(30,77,140,0.7);
+  border-radius: 50px;
+  padding: 1rem 1.8rem;
+  cursor: pointer;
+  min-width: 150px;
+  justify-content: space-between;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(58, 134, 255, 0.3);
+}
+
+.language-selector-current:hover {
+  background-color: #1e4d8c;
+  border-color: #3a86ff;
+  transform: scale(1.02);
+  box-shadow: 0 4px 15px rgba(58, 134, 255, 0.2);
+}
+
+.current-language {
+  display: flex;
+  align-items: center;
+  color: #f8f9fa;
+  font-weight: 500;
+}
+
+.flag-icon {
+  width: 36px;
+  height: 26px;
+  margin-right: 0.8rem;
+  border-radius: 3px;
+  object-fit: cover;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.language-code {
+  font-weight: 600;
+  font-size: 1.25rem;
+  letter-spacing: 0.5px;
+}
+
+.language-chevron {
+  color: #f8f9fa;
+  margin-left: 0.5rem;
+  transition: all 0.3s ease;
+  font-size: 1.1rem;
+}
+
+.language-chevron.open {
+  transform: rotate(180deg);
+}
+
+.language-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  background-color: #0a192f;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  width: 260px;
+  margin-top: 0;
+  z-index: 1004;
+  overflow: hidden;
+  display: none;
+  border: 1px solid rgba(58, 134, 255, 0.2);
+}
+
+.language-dropdown.show {
+  display: block;
+  animation: dropdownFade 0.3s ease;
+}
+
+.language-option {
+  display: flex;
+  align-items: center;
+  padding: 1.2rem 1.5rem;
+  color: #b0bec5;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.language-option:last-child {
+  border-bottom: none;
+}
+
+.language-option:hover,
+.language-option.active {
+  background-color: rgba(58,134,255,0.3);
+  color: #f8f9fa;
+  padding-left: 1.8rem;
+}
+
+.language-option .flag-icon {
+  width: 32px;
+  height: 22px;
+  margin-right: 1rem;
+}
+
+.mobile-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: #f8f9fa;
+  font-size: 2rem;
+  cursor: pointer;
+  padding: 0.5rem;
+  z-index: 1005;
+}
+
+.rtl {
+  direction: rtl;
+}
+
+.rtl .navbar-logo {
+  left: auto;
+  right: 2rem;
+}
+
+.rtl .language-selector-wrapper {
+  right: auto;
+  left: 2rem;
+}
+
+.rtl .flag-icon {
+  margin-left: 0.8rem;
+  margin-right: 0;
+}
+
+.rtl .language-chevron {
+  margin-right: 0.5rem;
+  margin-left: 0;
+}
+
+.rtl .language-dropdown {
+  left: 0;
+  right: auto;
+}
+
+@media (max-width: 1024px) {
+  .nav-links { 
+    display: none;
+  }
+  
+  .nav-links.mobile-open,
+  .nav-links.active {
+    display: flex !important;
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: #0a192f;
+    padding-top: 120px;
+    z-index: 998;
+    margin-top: 0;
+    overflow-y: auto;
+    justify-content: flex-start;
+    transform: none;
+  }
+  
+  .mobile-toggle { 
+    display: block;
+    position: absolute;
+    right: 2rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 2.2rem;
+    background: rgba(30,77,140,0.8);
+    border-radius: 8px;
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1001;
+    border: 1px solid rgba(58, 134, 255, 0.3);
+  }
+
+  .navbar-container {
+    justify-content: space-between;
+    height: 70px;
+    padding: 0 2rem;
+    position: relative;
+  }
+
+  .navbar-logo {
+    position: relative;
+    left: 0;
+    top: 0;
+    transform: none;
+    margin-right: auto;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    z-index: 1002;
+  }
+
+  .logo-image {
+    height: 100px !important;
+    max-height: 70px;
+  }
+
+  /* Language selector ko mobile navbar mein show karein - HUMBURGER SE DOOR */
+  .language-selector-wrapper {
+    display: flex !important;
+    position: absolute;
+    right: 7rem !important; /* Humburger se door - pehle 5rem tha */
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 1003;
+  }
+  
+  /* Language selector ki width bari karein */
+  .language-selector-current {
+    min-width: 110px !important; /* Width bari ki - pehle 90px tha */
+    width: auto !important;
+    padding: 0.8rem 1.2rem; /* Padding bhi bari ki */
+    justify-content: space-between; /* Flag aur code ke darmiyan space */
+  }
+  
+  .current-language {
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    width: 100%;
+  }
+  
+  .flag-icon {
+    width: 30px; /* Bari flag */
+    height: 22px;
+    margin-right: 10px;
+    margin-bottom: 0;
+  }
+  
+  .language-code {
+    font-size: 1.1rem; /* Bara font */
+    font-weight: 600;
+    flex-grow: 1; /* Code ko space lene do */
+  }
+  
+  .language-chevron {
+    display: block !important; /* Arrow show karein */
+    font-size: 1rem;
+    margin-left: 5px;
+  }
+  
+  /* Language dropdown ko mobile ke liye adjust karein */
+  .language-dropdown {
+    width: 220px; /* Dropdown ki width bhi bari */
+    right: -15px;
+    top: calc(100% + 5px);
+  }
+  
+  /* Jab mobile menu open ho to language selector ki styling */
+  .nav-links.mobile-open .language-selector-wrapper,
+  .nav-links.active .language-selector-wrapper {
+    display: block;
+    position: relative;
+    right: 0;
+    top: 0;
+    transform: none;
+    margin: 2rem auto;
+    width: 90%;
+    max-width: 300px;
+  }
+  
+  .nav-links.mobile-open .language-selector-current,
+  .nav-links.active .language-selector-current {
+    width: 100%;
+    min-width: 200px !important; /* Mobile menu mein aur bari width */
+    justify-content: space-between;
+    padding: 1.2rem 2rem;
+  }
+  
+  .nav-links.mobile-open .current-language,
+  .nav-links.active .current-language {
+    flex-direction: row;
+  }
+  
+  .nav-links.mobile-open .flag-icon,
+  .nav-links.active .flag-icon {
+    width: 36px;
+    height: 26px;
+    margin-right: 1rem;
+  }
+  
+  .nav-links.mobile-open .language-code,
+  .nav-links.active .language-code {
+    font-size: 1.3rem;
+  }
+  
+  .nav-links.mobile-open .language-chevron,
+  .nav-links.active .language-chevron {
+    display: block;
+    font-size: 1.2rem;
+  }
+  
+  .nav-links.mobile-open li,
+  .nav-links.active li { 
+    width: 100%; 
+    text-align: center;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.5s forwards;
+  }
+  
+  .nav-links.mobile-open li:nth-child(1),
+  .nav-links.active li:nth-child(1) { animation-delay: 0.1s; }
+  .nav-links.mobile-open li:nth-child(2),
+  .nav-links.active li:nth-child(2) { animation-delay: 0.2s; }
+  .nav-links.mobile-open li:nth-child(3),
+  .nav-links.active li:nth-child(3) { animation-delay: 0.3s; }
+  .nav-links.mobile-open li:nth-child(4),
+  .nav-links.active li:nth-child(4) { animation-delay: 0.4s; }
+  .nav-links.mobile-open li:nth-child(5),
+  .nav-links.active li:nth-child(5) { animation-delay: 0.5s; }
+  .nav-links.mobile-open li:nth-child(6),
+  .nav-links.active li:nth-child(6) { animation-delay: 0.6s; }
+  .nav-links.mobile-open li:nth-child(7),
+  .nav-links.active li:nth-child(7) { animation-delay: 0.7s; }
+  
+  .nav-links.mobile-open a,
+  .nav-links.active a { 
+    padding: 1.5rem 2rem;
+    font-size: 1.4rem;
+    border-bottom: 1px solid rgba(255,255,255,0.1); 
+  }
+  
+  .nav-links.mobile-open a::after,
+  .nav-links.active a::after { 
+    display: none; 
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0.5rem 0;
+  }
+  
+  .navbar-container {
+    height: 65px;
+    padding: 0 1.5rem;
+  }
+  
+  .logo-image {
+    height: 90px !important;
+    max-height: 60px;
+  }
+  
+  .mobile-toggle { 
+    font-size: 2rem;
+    right: 1.5rem;
+    width: 50px;
+    height: 50px;
+  }
+  
+  /* Mobile mein language selector ki position - HUMBURGER SE DOOR */
+  .language-selector-wrapper {
+    right: 6rem !important; /* Tablets pe bhi door */
+  }
+  
+  /* Language selector ki width medium screens ke liye */
+  .language-selector-current {
+    min-width: 105px !important;
+    padding: 0.7rem 1.1rem;
+  }
+  
+  .flag-icon {
+    width: 28px;
+    height: 20px;
+  }
+  
+  .language-code {
+    font-size: 1.05rem;
+  }
+  
+  .language-chevron {
+    font-size: 0.9rem;
+  }
+  
+  .nav-links.mobile-open,
+  .nav-links.active {
+    padding-top: 100px;
+  }
+  
+  .nav-links.mobile-open a,
+  .nav-links.active a { 
+    padding: 1.3rem 1.8rem;
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar-container {
+    padding: 0 1rem;
+    height: 60px;
+  }
+  
+  .logo-image {
+    height: 80px !important;
+    max-height: 50px;
+  }
+  
+  .mobile-toggle {
+    font-size: 1.8rem;
+    right: 1rem;
+    width: 45px;
+    height: 45px;
+    padding: 0.3rem;
+  }
+  
+  /* Chhoti screens ke liye - HUMBURGER SE DOOR */
+  .language-selector-wrapper {
+    right: 5rem !important;
+  }
+  
+  /* Small screens pe width */
+  .language-selector-current {
+    min-width: 95px !important;
+    padding: 0.6rem 1rem;
+  }
+  
+  .flag-icon {
+    width: 26px;
+    height: 18px;
+  }
+  
+  .language-code {
+    font-size: 1rem;
+  }
+  
+  .language-chevron {
+    font-size: 0.85rem;
+  }
+  
+  .nav-links.mobile-open,
+  .nav-links.active {
+    padding-top: 90px;
+  }
+  
+  .nav-links.mobile-open a,
+  .nav-links.active a { 
+    padding: 1.2rem 1.5rem;
+    font-size: 1.2rem;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes dropdownFade {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 360px) {
+  .navbar-container {
+    padding: 0 0.8rem;
+    height: 55px;
+  }
+  
+  .logo-image {
+    height: 70px !important;
+  }
+  
+  .mobile-toggle {
+    font-size: 1.6rem;
+    right: 0.8rem;
+    width: 40px;
+    height: 40px;
+  }
+  
+  /* Bohot chhoti screens ke liye - HUMBURGER SE DOOR */
+  .language-selector-wrapper {
+    right: 4.5rem !important;
+  }
+  
+  /* Very small screens pe width */
+  .language-selector-current {
+    min-width: 90px !important;
+    padding: 0.5rem 0.9rem;
+  }
+  
+  .flag-icon {
+    width: 24px;
+    height: 16px;
+  }
+  
+  .language-code {
+    font-size: 0.95rem;
+  }
+  
+  .language-chevron {
+    font-size: 0.8rem;
+  }
+  
+  .nav-links.mobile-open,
+  .nav-links.active {
+    padding-top: 80px;
+  }
+}
+
+@media (min-width: 1201px) {
+  .navbar-container {
+    max-width: 1500px;
+  }
+  
+  .logo-image {
+    height: 130px;
+  }
+  
+  .nav-links a {
+    font-size: 1.2rem;
+    padding: 1.4rem 1.8rem;
+  }
+  
+  .language-selector-current {
+    min-width: 160px;
+    padding: 1.1rem 2rem;
+  }
+  
+  .language-code {
+    font-size: 1.3rem;
+  }
+  
+  .flag-icon {
+    width: 38px;
+    height: 28px;
+  }
+}
+
+@media (min-width: 2000px) {
+  .navbar-container {
+    max-width: 1800px;
+    height: 100px;
+  }
+  
+  .logo-image {
+    height: 150px !important;
+  }
+  
+  .nav-links a {
+    font-size: 1.4rem;
+    padding: 1.6rem 2.2rem;
+  }
+  
+  .language-selector-current {
+    min-width: 180px;
+    padding: 1.2rem 2.2rem;
+  }
+  
+  .language-code {
+    font-size: 1.4rem;
+  }
+  
+  .flag-icon {
+    width: 42px;
+    height: 32px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .navbar {
+    z-index: 1000;
+  }
+  
+  .nav-links.mobile-open,
+  .nav-links.active {
+    z-index: 998 !important;
+  }
+  
+  .mobile-toggle {
+    z-index: 1001 !important;
+  }
+  
+  .navbar-logo {
+    z-index: 1002 !important;
+  }
+  
+  .language-selector-wrapper {
+    z-index: 1003 !important;
+  }
+  
+  .language-dropdown {
+    z-index: 1004 !important;
+  }
+}
+
+/* RTL support for mobile - HUMBURGER SE DOOR */
+@media (max-width: 1024px) {
+  .rtl .navbar-logo {
+    left: auto;
+    right: 0;
+    margin-left: auto;
+    margin-right: 0;
+  }
+  
+  .rtl .mobile-toggle {
+    left: 2rem; /* RTL mein left side pe humburger */
+    right: auto;
+  }
+  
+  .rtl .language-selector-wrapper {
+    left: 7rem !important; /* Humburger se door */
+    right: auto;
+  }
+  
+  .rtl .language-dropdown {
+    left: -15px;
+    right: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .rtl .mobile-toggle {
+    left: 1.5rem;
+  }
+  
+  .rtl .language-selector-wrapper {
+    left: 6rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .rtl .mobile-toggle {
+    left: 1rem;
+  }
+  
+  .rtl .language-selector-wrapper {
+    left: 5rem !important;
+  }
+}
+
+@media (max-width: 360px) {
+  .rtl .mobile-toggle {
+    left: 0.8rem;
+  }
+  
+  .rtl .language-selector-wrapper {
+    left: 4.5rem !important;
+  }
+}

@@ -1,0 +1,1185 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #0a192f;
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 100%;
+  overflow-x: hidden;
+  background: #0a192f;
+}
+
+/* Main Sections - FIXED STABLE LAYOUT */
+.yachts-section,
+.rent-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  padding: 100px 80px;
+  align-items: center;
+  background: #0a192f;
+  min-height: 90vh;
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+}
+
+.yachts-content,
+.rent-content {
+  max-width: 560px;
+  width: 100%;
+  padding: 0;
+  position: relative;
+}
+
+.rent-image {
+  order: 1;
+}
+
+.rent-content {
+  order: 2;
+}
+
+/* Tag Line - FIXED */
+.tag-line {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.tag {
+  font-size: 14px;
+  font-weight: 500;
+  color: #4da6ff;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  display: inline-block;
+}
+
+.divider {
+  width: 60px;
+  height: 2px;
+  background: #4da6ff;
+  position: relative;
+}
+
+/* Title - STABLE NO MOVEMENT */
+.title {
+  font-size: 52px;
+  font-weight: 400;
+  color: #ffffff;
+  line-height: 1.1;
+  margin-bottom: 30px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  position: relative;
+  width: 100%;
+}
+
+/* Description - STABLE */
+.description {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #ffffff;
+  margin-bottom: 40px;
+  font-weight: 300;
+  opacity: 0.9;
+  position: relative;
+  width: 100%;
+}
+
+/* Action Button - STABLE */
+.action-btn {
+  padding: 16px 40px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+  background: transparent;
+  border: 2px solid #4da6ff;
+  color: #4da6ff;
+  position: relative;
+  display: inline-block;
+}
+
+.action-btn:hover {
+  background: rgba(77, 166, 255, 0.1);
+  color: #4da6ff;
+  transform: translateY(-2px);
+  border-color: #4da6ff;
+}
+
+/* Images - STABLE */
+.yachts-image,
+.rent-image {
+  position: relative;
+  height: 500px;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(77, 166, 255, 0.2);
+  width: 100%;
+}
+
+.yachts-image img,
+.rent-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Popup Overlay */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(10, 25, 47, 0.98);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  padding: 20px;
+}
+
+.popup-container {
+  background: rgba(10, 25, 47, 0.95);
+  border-radius: 20px;
+  width: 100%;
+  max-width: 1600px;
+  max-height: 90vh;
+  overflow-y: auto;
+  border: 2px solid rgba(77, 166, 255, 0.3);
+  box-shadow: 0 40px 80px rgba(0, 0, 0, 0.5);
+  position: relative;
+}
+
+.popup-container::-webkit-scrollbar {
+  width: 8px;
+}
+
+.popup-container::-webkit-scrollbar-track {
+  background: rgba(77, 166, 255, 0.1);
+  border-radius: 4px;
+}
+
+.popup-container::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #4da6ff, #2d8cff);
+  border-radius: 4px;
+}
+
+.popup-title-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 40px;
+  position: relative;
+  min-height: 80px;
+}
+
+.popup-title-section h2 {
+  font-size: 36px;
+  font-weight: 400;
+  color: #ffffff;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  margin: 0;
+  text-align: center;
+  width: 100%;
+}
+
+.popup-title-section .popup-close {
+  position: absolute;
+  top: 25px;
+  right: 25px;
+  background: rgba(77, 166, 255, 0.1);
+  border: 1px solid rgba(77, 166, 255, 0.3);
+  font-size: 32px;
+  color: #ffffff;
+  cursor: pointer;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.popup-title-section .popup-close:hover {
+  background: rgba(77, 166, 255, 0.2);
+  color: #4da6ff;
+  border-color: #4da6ff;
+}
+
+.boats-grid-container {
+  padding: 0 30px 40px 30px;
+  width: 100%;
+}
+
+.boats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  padding: 20px 0;
+  width: 100%;
+}
+
+.boat-item {
+  background: rgba(17, 34, 64, 0.9);
+  border: 1px solid rgba(77, 166, 255, 0.2);
+  border-radius: 15px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 720px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  width: 100%;
+  position: relative;
+}
+
+.boat-item:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(77, 166, 255, 0.2);
+  border-color: rgba(77, 166, 255, 0.4);
+}
+
+.boat-image-wrapper {
+  position: relative;
+  height: 380px;
+  overflow: hidden;
+  flex-shrink: 0;
+  width: 100%;
+}
+
+.boat-image-content {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+  display: block;
+}
+
+.boat-item:hover .boat-image-content {
+  transform: scale(1.05);
+}
+
+.boat-tag {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: #4da6ff;
+  color: #0a192f;
+  padding: 10px 20px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  border-radius: 5px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.boat-info {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex: 1;
+  width: 100%;
+}
+
+.boat-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #ffffff;
+  line-height: 1.3;
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  height: 65px;
+  display: flex;
+  align-items: center;
+}
+
+.boat-specs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin: 10px 0;
+  flex-shrink: 0;
+  width: 100%;
+}
+
+.spec-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 15px;
+  background: rgba(77, 166, 255, 0.08);
+  border-radius: 10px;
+  border: 1px solid rgba(77, 166, 255, 0.15);
+  transition: all 0.3s ease;
+}
+
+.boat-item:hover .spec-box {
+  background: rgba(77, 166, 255, 0.12);
+  border-color: rgba(77, 166, 255, 0.25);
+}
+
+.spec-main {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.spec-sub {
+  font-size: 13px;
+  font-weight: 500;
+  color: #a8c6ff;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+}
+
+.boat-details {
+  color: #a8c6ff;
+  font-size: 16px;
+  line-height: 1.7;
+  margin: 15px 0;
+  flex: 1;
+  min-height: 85px;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.boat-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+  padding-top: 25px;
+  border-top: 1px solid rgba(77, 166, 255, 0.2);
+  width: 100%;
+}
+
+.boat-cost {
+  font-size: 28px;
+  font-weight: 700;
+  color: #4da6ff;
+  text-align: center;
+  flex-shrink: 0;
+  min-width: 120px;
+}
+
+.boat-action-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.pdf-download-btn,
+.whatsapp-inquiry-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 100px;
+}
+
+.pdf-download-btn {
+  background: rgba(231, 76, 60, 0.1);
+  color: #e74c3c;
+  border: 1px solid rgba(231, 76, 60, 0.3);
+}
+
+.whatsapp-inquiry-btn {
+  background: rgba(37, 211, 102, 0.1);
+  color: #25D366;
+  border: 1px solid rgba(37, 211, 102, 0.3);
+}
+
+.pdf-download-btn:hover {
+  background: rgba(231, 76, 60, 0.2);
+  border-color: #e74c3c;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(231, 76, 60, 0.2);
+}
+
+.whatsapp-inquiry-btn:hover {
+  background: rgba(37, 211, 102, 0.2);
+  border-color: #25D366;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(37, 211, 102, 0.2);
+}
+
+/* Yacht Detail Modal */
+.yacht-detail-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(10, 25, 47, 0.98);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3000;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.yacht-detail-modal {
+  background: rgba(17, 34, 64, 0.97);
+  border-radius: 20px;
+  width: 100%;
+  max-width: 1000px;
+  max-height: 90vh;
+  overflow-y: auto;
+  border: 2px solid rgba(77, 166, 255, 0.3);
+  box-shadow: 0 40px 80px rgba(0, 0, 0, 0.5);
+  position: relative;
+  animation: modalSlideIn 0.4s ease-out;
+  margin: 0 auto;
+}
+
+@keyframes modalSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.close-modal-btn {
+  position: absolute;
+  top: 25px;
+  right: 25px;
+  background: rgba(77, 166, 255, 0.1);
+  border: 1px solid rgba(77, 166, 255, 0.3);
+  color: #ffffff;
+  font-size: 32px;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.close-modal-btn:hover {
+  background: rgba(77, 166, 255, 0.2);
+  color: #4da6ff;
+  border-color: #4da6ff;
+  transform: rotate(90deg);
+}
+
+.yacht-detail-header {
+  padding: 50px 50px 30px;
+  text-align: center;
+  border-bottom: 1px solid rgba(77, 166, 255, 0.2);
+  width: 100%;
+}
+
+.yacht-detail-header h2 {
+  font-size: 40px;
+  font-weight: 400;
+  color: #ffffff;
+  margin-bottom: 20px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  line-height: 1.2;
+}
+
+.yacht-type-badge {
+  display: inline-block;
+  padding: 10px 25px;
+  background: #4da6ff;
+  color: #0a192f;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  border-radius: 6px;
+  box-shadow: 0 4px 15px rgba(77, 166, 255, 0.3);
+}
+
+.yacht-detail-content {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: center;
+  width: 100%;
+}
+
+.main-yacht-image {
+  width: 100%;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(77, 166, 255, 0.2);
+  margin-bottom: 20px;
+}
+
+.main-yacht-image img {
+  width: 100%;
+  height: auto;
+  max-height: 500px;
+  object-fit: cover;
+  display: block;
+  border-radius: 15px;
+}
+
+.yacht-info-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.price-section {
+  text-align: center;
+  padding: 25px;
+  background: rgba(77, 166, 255, 0.1);
+  border-radius: 12px;
+  border: 1px solid rgba(77, 166, 255, 0.2);
+  box-shadow: 0 8px 25px rgba(77, 166, 255, 0.1);
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+.price {
+  font-size: 44px;
+  font-weight: 700;
+  color: #4da6ff;
+  margin-bottom: 10px;
+  letter-spacing: -1px;
+}
+
+.charter-note {
+  color: #a8c6ff;
+  font-size: 16px;
+  opacity: 0.9;
+  font-weight: 300;
+}
+
+.key-specs {
+  background: rgba(17, 34, 64, 0.7);
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid rgba(77, 166, 255, 0.2);
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+.key-specs h4 {
+  font-size: 22px;
+  margin-bottom: 25px;
+  color: #ffffff;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-weight: 400;
+}
+
+.specs-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  width: 100%;
+}
+
+.spec-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px;
+  background: rgba(77, 166, 255, 0.08);
+  border-radius: 10px;
+  border: 1px solid rgba(77, 166, 255, 0.15);
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.spec-item:hover {
+  background: rgba(77, 166, 255, 0.12);
+  border-color: rgba(77, 166, 255, 0.25);
+  transform: translateY(-2px);
+}
+
+.spec-label {
+  color: #a8c6ff;
+  font-weight: 500;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+}
+
+.spec-value {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.description-section,
+.features-section {
+  background: rgba(17, 34, 64, 0.7);
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid rgba(77, 166, 255, 0.2);
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+.description-section h4,
+.features-section h4 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: #ffffff;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-weight: 400;
+}
+
+.description-section p {
+  color: #a8c6ff;
+  line-height: 1.8;
+  font-size: 17px;
+  font-weight: 300;
+}
+
+.features-list {
+  list-style: none;
+  padding-left: 0;
+  width: 100%;
+}
+
+.features-list li {
+  color: #a8c6ff;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(77, 166, 255, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 16px;
+  font-weight: 300;
+}
+
+.features-list li:before {
+  content: "✓";
+  color: #4da6ff;
+  font-weight: bold;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.features-list li:last-child {
+  border-bottom: none;
+}
+
+.action-buttons-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 20px;
+  width: 100%;
+}
+
+.download-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 20px;
+  background: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 25px rgba(231, 76, 60, 0.2);
+  width: 100%;
+}
+
+.download-btn:hover {
+  background: #c0392b;
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(231, 76, 60, 0.3);
+}
+
+.whatsapp-section {
+  text-align: center;
+  margin-top: 10px;
+  width: 100%;
+}
+
+.whatsapp-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 20px;
+  background: #25D366;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  box-shadow: 0 8px 25px rgba(37, 211, 102, 0.2);
+}
+
+.whatsapp-btn:hover {
+  background: #1da851;
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(37, 211, 102, 0.3);
+}
+
+.whatsapp-note {
+  color: #a8c6ff;
+  font-size: 14px;
+  margin-top: 12px;
+  font-weight: 300;
+  opacity: 0.8;
+}
+
+/* =============== RESPONSIVE - STABLE TEXT FIX =============== */
+@media (max-width: 1400px) {
+  .popup-container {
+    max-width: 95%;
+  }
+  
+  .specs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 1200px) {
+  .yachts-section,
+  .rent-section {
+    padding: 80px 60px;
+    gap: 60px;
+  }
+  
+  .boats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .popup-title-section h2 {
+    font-size: 32px;
+  }
+  
+  .yacht-detail-header h2 {
+    font-size: 36px;
+  }
+  
+  .price {
+    font-size: 40px;
+  }
+  
+  .specs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 992px) {
+  .yachts-section,
+  .rent-section {
+    padding: 70px 40px;
+    gap: 50px;
+  }
+  
+  .title {
+    font-size: 42px;
+  }
+  
+  .description {
+    font-size: 16px;
+  }
+  
+  .yachts-image,
+  .rent-image {
+    height: 400px;
+  }
+  
+  .boats-grid {
+    gap: 25px;
+  }
+  
+  .boat-item {
+    height: 700px;
+  }
+  
+  .boat-info {
+    padding: 25px;
+  }
+  
+  .boat-specs {
+    gap: 12px;
+  }
+  
+  .spec-box {
+    padding: 12px;
+  }
+  
+  .yacht-detail-modal {
+    max-height: 95vh;
+    margin: 10px;
+  }
+  
+  .yacht-detail-header {
+    padding: 40px 30px 25px;
+  }
+  
+  .yacht-detail-header h2 {
+    font-size: 32px;
+  }
+  
+  .yacht-detail-content {
+    padding: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .yachts-section,
+  .rent-section {
+    padding: 60px 30px;
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .rent-image {
+    order: -1;
+  }
+  
+  .yachts-content,
+  .rent-content {
+    max-width: 100%;
+    text-align: center;
+  }
+  
+  .tag-line {
+    align-items: center;
+  }
+  
+  .title {
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .description {
+    font-size: 16px;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  .action-btn {
+    width: auto;
+    display: inline-block;
+  }
+  
+  .yachts-image,
+  .rent-image {
+    height: 350px;
+  }
+  
+  .popup-title-section {
+    padding: 20px;
+  }
+  
+  .popup-title-section h2 {
+    font-size: 26px;
+    padding-right: 40px;
+  }
+  
+  .boats-grid-container {
+    padding: 0 20px 30px 20px;
+  }
+  
+  .boats-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .boat-item {
+    height: 680px;
+    margin: 0 auto;
+  }
+  
+  .boat-image-wrapper {
+    height: 320px;
+  }
+  
+  .boat-title {
+    font-size: 22px;
+    text-align: center;
+    height: auto;
+    min-height: 55px;
+    display: block;
+  }
+  
+  .boat-specs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .boat-details {
+    text-align: center;
+  }
+  
+  .boat-actions {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+  
+  .boat-action-buttons {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .yacht-detail-header h2 {
+    font-size: 28px;
+  }
+  
+  .yacht-type-badge {
+    font-size: 14px;
+    padding: 8px 20px;
+  }
+  
+  .price {
+    font-size: 36px;
+  }
+  
+  .specs-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .yacht-detail-content {
+    padding: 25px;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 576px) {
+  .yachts-section,
+  .rent-section {
+    padding: 50px 20px;
+  }
+  
+  .title {
+    font-size: 32px;
+  }
+  
+  .description {
+    font-size: 15px;
+  }
+  
+  .action-btn {
+    padding: 14px 30px;
+    font-size: 13px;
+  }
+  
+  .yachts-image,
+  .rent-image {
+    height: 300px;
+  }
+  
+  .boat-item {
+    height: 660px;
+  }
+  
+  .boat-image-wrapper {
+    height: 280px;
+  }
+  
+  .boat-title {
+    font-size: 20px;
+  }
+  
+  .boat-details {
+    font-size: 15px;
+  }
+  
+  .boat-cost {
+    font-size: 26px;
+  }
+  
+  .yacht-detail-header h2 {
+    font-size: 26px;
+  }
+  
+  .yacht-detail-content {
+    padding: 20px;
+    gap: 25px;
+  }
+  
+  .download-btn,
+  .whatsapp-btn {
+    padding: 18px;
+    font-size: 16px;
+  }
+  
+  .main-yacht-image img {
+    max-height: 350px;
+  }
+}
+
+@media (max-width: 480px) {
+  .yachts-section,
+  .rent-section {
+    padding: 40px 15px;
+  }
+  
+  .title {
+    font-size: 28px;
+  }
+  
+  .tag {
+    font-size: 13px;
+  }
+  
+  .action-btn {
+    padding: 12px 25px;
+  }
+  
+  .boat-item {
+    height: 640px;
+  }
+  
+  .boat-image-wrapper {
+    height: 250px;
+  }
+  
+  .boat-info {
+    padding: 20px;
+  }
+  
+  .boat-specs {
+    grid-template-columns: 1fr;
+  }
+  
+  .spec-main {
+    font-size: 16px;
+  }
+  
+  .spec-sub {
+    font-size: 12px;
+  }
+  
+  .boat-action-buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .yacht-detail-header {
+    padding: 30px 15px 20px;
+  }
+  
+  .yacht-detail-header h2 {
+    font-size: 24px;
+  }
+  
+  .price {
+    font-size: 32px;
+  }
+  
+  .specs-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .spec-item {
+    padding: 15px;
+  }
+  
+  .spec-label {
+    font-size: 13px;
+  }
+  
+  .spec-value {
+    font-size: 18px;
+  }
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(77, 166, 255, 0.1);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #4da6ff, #2d8cff);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #2d8cff, #4da6ff);
+}
+
+/* Animations */
+.boat-item,
+.yacht-detail-modal {
+  animation: fadeInUp 0.5s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Button focus states */
+button:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(77, 166, 255, 0.3);
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 400;
+  letter-spacing: -0.5px;
+}
+
+p {
+  line-height: 1.8;
+  font-weight: 300;
+}
+
+/* Smooth transitions */
+* {
+  transition: all 0.3s ease;
+}
